@@ -43,6 +43,12 @@ export default async function AdminReviews({
           <Plus size={18} /> Добавить отзыв
         </Link>
       </div>
+
+      {resolvedParams.error === 'save-failed' && (
+        <div role="alert" className="mb-6 rounded-xl border border-red-300 bg-red-50 px-5 py-4 text-red-900">
+          Не удалось сохранить отзыв. Подробности записаны в журнал сервера. Проверьте форму и попробуйте снова.
+        </div>
+      )}
       
       {/* Табы фильтрации */}
       <div className="flex bg-white rounded-xl p-1 border border-forest/15 shadow-sm overflow-x-auto max-w-min mb-6">
